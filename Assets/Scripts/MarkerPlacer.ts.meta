@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/20a417e0-2fef-4721-9dba-45603febe20a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> df731258-ef6a-4f2d-ac2a-0ec516128d47
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> df731258-ef6a-4f2d-ac2a-0ec516128d47
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 79862ca2-6ff2-4018-b296-836a0c4c69aa
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/79862ca2-6ff2-4018-b296-836a0c4c69aa>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: ce132b06-5ced-4ef4-862c-5ac63a846968
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    cylinderMesh: false
+    gazeReticle: false
+    hintTextHost: false
+    markerManager: false
+    sphereMesh: false
+    unlitMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - markerManager: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      gazeReticle: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      hintTextHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sphereMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      cylinderMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      unlitMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 markerManager {"hint":"Reference to MarkerManager component"}'
+    - '// @input SceneObject cameraObject {"hint":"Main perspective Camera SceneObject"}'
+    - '// @input SceneObject gazeReticle {"hint":"Scene-authored GazeReticle SceneObject"}'
+    - '// @input SceneObject hintTextHost {"hint":"Scene-authored HintText SceneObject"}'
+    - '// @input Asset.RenderMesh sphereMesh {"hint":"Sphere primitive mesh for reticle dot"}'
+    - '// @input Asset.RenderMesh cylinderMesh {"hint":"Cylinder primitive mesh for reticle dark outline ring"}'
+    - '// @input Asset.Material unlitMaterial {"hint":"Base unlit material cloned for reticle visuals"}'

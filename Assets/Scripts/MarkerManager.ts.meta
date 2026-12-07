@@ -1,0 +1,68 @@
+- !<AssetImportMetadata/90de36fa-0d78-41cb-98a4-3d3f0f566b0c>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f01e161d-5a69-4fc3-8b7a-7dbf939b4bae
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f01e161d-5a69-4fc3-8b7a-7dbf939b4bae
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 89bb26fa-260e-4819-b4b6-62eed4524085
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/89bb26fa-260e-4819-b4b6-62eed4524085>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: ba102952-296e-4550-a6b0-5a98a1021f9d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    activeNoteWindowHost: false
+    cameraObject: false
+    coneMesh: false
+    cylinderMesh: false
+    markerRoot: false
+    sphereMesh: false
+    tagRowHost: false
+    unlitMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - markerRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      tagRowHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      activeNoteWindowHost: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      sphereMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      coneMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      cylinderMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      unlitMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject markerRoot {"hint":"World-tracked parent for spawned markers (defaults to this SceneObject)"}'
+    - '// @input SceneObject tagRowHost {"hint":"Scene-authored host for the active marker TagRow"}'
+    - '// @input SceneObject activeNoteWindowHost {"hint":"Scene-authored host for the active marker NoteWindow"}'
+    - '// @input SceneObject cameraObject {"hint":"Main perspective Camera SceneObject"}'
+    - '// @input Asset.RenderMesh sphereMesh {"hint":"Primitive sphere mesh for pin head and ring"}'
+    - '// @input Asset.RenderMesh coneMesh {"hint":"Primitive cone mesh for pin tip"}'
+    - '// @input Asset.RenderMesh cylinderMesh {"hint":"Primitive cylinder mesh for collar and active ring"}'
+    - '// @input Asset.Material unlitMaterial {"hint":"Base unlit material cloned per marker part"}'

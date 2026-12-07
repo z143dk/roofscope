@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/e26e4320-b09e-4773-a2f4-14591f74bd32>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7d1bb356-e59c-4bff-8b1f-ad661eea152a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7d1bb356-e59c-4bff-8b1f-ad661eea152a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7b63c588-e333-4f9d-9193-fe16da8fb182
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7b63c588-e333-4f9d-9193-fe16da8fb182>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 85bc14fb-e03e-4ff6-abc7-17ea25fbcf87
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    markerManager: false
+    useCannedNoteFallback: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - markerManager: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      useCannedNoteFallback: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 markerManager {"hint":"Reference to MarkerManager component"}'
+    - '// @input bool useCannedNoteFallback = true {"label":"Use Canned Note Fallback", "hint":"Single mode flag (B4): true cycles 5 canned phrases on active marker pinch; false opens live AsrModule 8s listening window"}'
