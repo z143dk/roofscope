@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/ab52032c-6dfc-43f3-957f-240c9a633b44>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 714de022-9c50-46a3-9aec-c8906a9ac61f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 714de022-9c50-46a3-9aec-c8906a9ac61f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ae0e6e14-12ff-4bb1-97d3-75099cb88129
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ae0e6e14-12ff-4bb1-97d3-75099cb88129>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fa6c1034-2014-4b86-b250-12c43bcec443
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    pitchRisePerTwelve: false
+    rakeLengthCm: false
+    roofPlaneInteractable: false
+    standInBannerText: false
+    widthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - roofPlaneInteractable: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      standInBannerText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      widthCm: !<float> 240.000000
+      rakeLengthCm: !<float> 180.000000
+      pitchRisePerTwelve: !<float> 6.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 roofPlaneInteractable {"hint":"Optional Interactable on the stand-in roof plane so direct pinches drop corners on the hit point."}'
+    - '// @input Component.Text standInBannerText {"hint":"Optional Text banner labeling the preview stand-in roof plane."}'
+    - "// @input float widthCm = 240 {\"hint\":\"Stand-in roof plane width (eave length) in centimeters (default 240 cm ~ 7'10\\\").\"}"
+    - "// @input float rakeLengthCm = 180 {\"hint\":\"Stand-in roof slope length (rake length) in centimeters (default 180 cm ~ 5'11\\\").\"}"
+    - '// @input float pitchRisePerTwelve = 6 {"hint":"Stand-in pitch rise per 12 (default 6 => 6/12 = 26.57 deg)."}'

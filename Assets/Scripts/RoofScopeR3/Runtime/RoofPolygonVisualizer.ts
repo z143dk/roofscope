@@ -181,7 +181,7 @@ export class RoofPolygonVisualizer
     const tf = badgeObj.getTransform()
     const pos = new vec3(
       facet.centroidCm.x,
-      facet.centroidCm.y + 8.0,
+      facet.centroidCm.y + 12.0,
       facet.centroidCm.z
     )
     tf.setWorldPosition(pos)
@@ -189,7 +189,7 @@ export class RoofPolygonVisualizer
 
     const txt = badgeObj.createComponent("Component.Text")
     txt.text = `${facet.name}\n${facet.slopedAreaSqFt.toFixed(1)} sq ft (${(facet.slopedAreaSqFt / 100).toFixed(2)} sq)\nPitch ${facet.pitch}`
-    txt.size = 38
+    txt.size = 96
     txt.horizontalAlignment = HorizontalAlignment.Center
     txt.verticalAlignment = VerticalAlignment.Center
     txt.textFill.color = new vec4(0.65, 1.0, 0.85, 1.0)
@@ -280,7 +280,7 @@ export class RoofPolygonVisualizer
     obj.setParent(parent)
     const pos = new vec3(
       (a.x + b.x) * 0.5,
-      (a.y + b.y) * 0.5 + 4.5,
+      (a.y + b.y) * 0.5 + 6.5,
       (a.z + b.z) * 0.5
     )
     const tf = obj.getTransform()
@@ -289,7 +289,7 @@ export class RoofPolygonVisualizer
 
     const txt = obj.createComponent("Component.Text")
     txt.text = label
-    txt.size = 28
+    txt.size = 68
     txt.horizontalAlignment = HorizontalAlignment.Center
     txt.verticalAlignment = VerticalAlignment.Center
     txt.textFill.color = new vec4(0.92, 0.98, 1.0, 1.0)

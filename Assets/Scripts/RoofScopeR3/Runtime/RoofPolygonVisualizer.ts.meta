@@ -1,0 +1,65 @@
+- !<AssetImportMetadata/298f25fd-c252-4612-ab56-481d19d48142>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7692859f-05dc-44aa-82ce-7c1a60b81546
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7692859f-05dc-44aa-82ce-7c1a60b81546
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0d6610d7-0c2b-4024-b1ac-7ecbf5a05519
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0d6610d7-0c2b-4024-b1ac-7ecbf5a05519>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 0e5c090d-acd2-47e9-a9be-7fa33b835a55
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    closedFacetMaterial: false
+    cornerPinMesh: false
+    cornerPinSizeCm: false
+    draftTapeMaterial: false
+    tapeSegmentMesh: false
+    tapeThicknessCm: false
+    visualRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - visualRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cornerPinMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      tapeSegmentMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      draftTapeMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      closedFacetMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      tapeThicknessCm: 1.200000
+      cornerPinSizeCm: 3.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject visualRoot {"hint":"Parent SceneObject that holds generated 3D corner pins, tape segments, and facet badges."}'
+    - '// @input Asset.RenderMesh cornerPinMesh {"hint":"Optional primitive sphere/pin prefab or mesh used for corner markers (~3.5 cm diameter)."}'
+    - '// @input Asset.RenderMesh tapeSegmentMesh {"hint":"Optional primitive cylinder/box mesh scaled along segments for 3D tape lines."}'
+    - '// @input Asset.Material draftTapeMaterial {"hint":"Bright unlit material for active draft tape lines (additive-safe cyan/white)."}'
+    - '// @input Asset.Material closedFacetMaterial {"hint":"Bright unlit material for closed facet outlines (additive-safe emerald/lime)."}'
+    - '// @input float tapeThicknessCm = 1.2 {"hint":"Visual thickness of 3D tape lines in centimeters."}'
+    - '// @input float cornerPinSizeCm = 3.6 {"hint":"Visual diameter of corner pin markers in centimeters."}'

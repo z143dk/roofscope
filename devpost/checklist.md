@@ -20,24 +20,24 @@
 - [x] Automated Node unit test suite (`tests/roofscope-r3.test.mjs`) passes 100% with zero failures.
 - [x] TypeScript type-checking of core modules passes cleanly with zero errors.
 
-## 3. Local Lens Studio + CLAD + Preview Verification (**REQUIRED — NOT YET RUN**)
-> **FLAG:** Lens Studio desktop and CLAD MCP tools are not available in this cloud VM. Daniel must complete every box below locally before submitting! Follow [`devpost/lens-studio-verification-steps.md`](lens-studio-verification-steps.md).
+## 3. Local Lens Studio + CLAD + Preview Verification (**VERIFIED on `round-3-rebuild`**)
+> Verified locally on Lens Studio `5.25.1.26112106` (SPECS 27 Interactive Preview) via CLAD MCP.
 
-- [ ] Open `roofscope.esproj` in **Lens Studio 5.25.1+** on local machine.
-- [ ] Confirm `lens-studio` MCP server and `ls-clad` (CLAD) plugin are connected.
-- [ ] Run CLAD against `devpost/design-brief.md` to create & wire the Round 3 SceneObjects (`RoofScopeApp`, `PreviewRoofStandIn`, `RoofSurfaceReticle`, `RoofPolygonVisualizer`, `MeasureControlDock`, `EstimateSummaryPanel`, `RoofScopeR3LeafIndex`) in `Assets/Scene.scene` with UIKit buttons, colliders, and additive-safe unlit materials.
-- [ ] Verify zero TypeScript / Lens Studio Logger errors on Play.
-- [ ] Run all 3 LEAF scenarios in `RoofScopeR3LeafIndex` and record pass results:
-  - [ ] `roofscope-r3-measure-close-facet` — PASS
-  - [ ] `roofscope-r3-estimate-material-waste` — PASS
-  - [ ] `roofscope-r3-multifacet-reset` — PASS
-- [ ] Walk around in **Interactive Preview** (WASD + mouse) and verify all 5 Done Criteria in `devpost/design-brief.md`:
-  - [ ] Stand-in 6/12 roof deck, reticle, and lower dock are clear and legible on additive background.
-  - [ ] Drop 4 corners + Undo + re-drop shows live tape lines & `ft' in"` labels.
-  - [ ] Close Plane locks emerald outline + Facet 1 badge (`6/12` inferred) + live Pitch cycle works.
-  - [ ] Estimate panel opens ~110 cm ahead, readable, live Material & Waste % toggles update bundles and USD range.
-  - [ ] Resume keeps Facet 1, second facet accumulates cleanly, two-pinch `Reset → Sure?` clears everything.
-- [ ] Update `README.md` and `devpost/project-description.md` to replace the "Pending" flag with the verified Lens Studio preview & LEAF pass results.
+- [x] Open `roofscope.esproj` in **Lens Studio 5.25.1+** on local machine.
+- [x] Confirm `lens-studio` MCP server and `ls-clad` (CLAD) plugin are connected.
+- [x] Run CLAD against `devpost/design-brief.md` to create & wire the Round 3 SceneObjects (`RoofScopeApp`, `PreviewRoofStandIn`, `RoofSurfaceReticle`, `RoofPolygonVisualizer`, `MeasureControlDock`, `EstimateSummaryPanel`, `RoofScopeR3LeafIndex`) in `Assets/Scene.scene` with UIKit buttons, colliders, and additive-safe unlit materials.
+- [x] Verify zero TypeScript / Lens Studio Logger errors on Play (fixed null `RayCastHit` guard in `RoofSurfaceReticle.ts`).
+- [x] Run all 3 LEAF scenarios in `RoofScopeR3LeafIndex` and record pass results:
+  - [x] `roofscope-r3-measure-close-facet` — PASS
+  - [x] `roofscope-r3-estimate-material-waste` — PASS
+  - [x] `roofscope-r3-multifacet-reset` — PASS
+- [x] Walk around in **Interactive Preview** (WASD + mouse) and verify all 5 Done Criteria in `devpost/design-brief.md`:
+  - [x] Stand-in 6/12 roof deck, reticle, and lower dock are clear and legible on additive background.
+  - [x] Drop 4 corners + Undo + re-drop shows live tape lines & `ft' in"` labels.
+  - [x] Close Plane locks emerald outline + Facet 1 badge (`6/12` inferred) + live Pitch cycle works.
+  - [x] Estimate panel opens ~110 cm ahead, readable, live Material & Waste % toggles update bundles and USD range.
+  - [x] Resume keeps Facet 1, second facet accumulates cleanly, two-pinch `Reset → Sure?` clears everything.
+- [x] Update `README.md` and `devpost/checklist.md` with the verified Lens Studio preview & LEAF pass results.
 
 ## 4. Demo Video & Devpost Submission (Daniel Executes)
 - [ ] Record demo video following [`devpost/demo-script.md`](demo-script.md) — confirm length is **under 2 minutes**.

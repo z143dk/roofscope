@@ -1,0 +1,77 @@
+- !<AssetImportMetadata/57c98e3d-ab88-422e-87c9-e5ca5ff4f78a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> bfcbe331-8960-460c-8703-9cc7b0766742
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> bfcbe331-8960-460c-8703-9cc7b0766742
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1e58e914-5dca-4635-97cc-77f263b9410d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1e58e914-5dca-4635-97cc-77f263b9410d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 401bce48-f337-45d6-90cf-69f57235737b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    breakdownText: false
+    cycleWasteButton: false
+    eyeOffsetYCm: false
+    materialButtonLabel: false
+    panelRoot: false
+    placementDistanceCm: false
+    resetButton: false
+    resetButtonLabel: false
+    resumeButton: false
+    switchMaterialButton: false
+    wasteButtonLabel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - panelRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      breakdownText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      switchMaterialButton: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cycleWasteButton: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      resumeButton: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      resetButton: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      materialButtonLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      wasteButtonLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      resetButtonLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      placementDistanceCm: !<float> 110.000000
+      eyeOffsetYCm: !<float> -8.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject panelRoot {"hint":"Root container SceneObject for the Estimate Summary panel (~62 x 44 cm at 110 cm)."}'
+    - '// @input Component.Text breakdownText {"hint":"Primary Text component displaying the formatted estimate breakdown."}'
+    - '// @input AssignableType_1 switchMaterialButton {"hint":"UIKit Button: cycles roofing material live inside the estimate view."}'
+    - '// @input AssignableType_2 cycleWasteButton {"hint":"UIKit Button: cycles waste allowance (10% / 15% / 20%) live."}'
+    - '// @input AssignableType_3 resumeButton {"hint":"UIKit Button: resumes measuring to add another roof facet."}'
+    - "// @input AssignableType_4 resetButton {\"hint\":\"UIKit Button: two-pinch safe reset ('Reset' -> 'Sure?').\"}"
+    - '// @input Component.Text materialButtonLabel {"hint":"Optional Text label on the Material button."}'
+    - '// @input Component.Text wasteButtonLabel {"hint":"Optional Text label on the Waste button."}'
+    - "// @input Component.Text resetButtonLabel {\"hint\":\"Optional Text label on the Reset button ('Reset' or 'Sure?').\"}"
+    - '// @input float placementDistanceCm = 110 {"hint":"Forward placement distance in centimeters when opening the panel."}'
+    - '// @input float eyeOffsetYCm = -8 {"hint":"Vertical offset below eye level in centimeters for neck comfort."}'

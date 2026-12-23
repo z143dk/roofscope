@@ -91,29 +91,26 @@ export class RoofSurfaceReticle
     const rayEnd = origin.add(lookDir.uniformScale(this.maxRayDistanceCm))
     const fallbackPos = origin.add(lookDir.uniformScale(this.fallbackDistanceCm))
 
-    let hitApplied = false
-    this.probe.rayCast(origin, rayEnd, (hit: RayCastHit) => {
-      hitApplied = true
-      this.lastHitSurface = true
-      this.currentAimPointCm = {
-        x: hit.position.x,
-        y: hit.position.y,
-        z: hit.position.z,
+    this.probe.rayCast(origin, rayEnd, (hit: RayCastHit | null) => {
+      if (hit && !isNull(hit)) {
+        this.lastHitSurface = true
+        this.currentAimPointCm = {
+          x: hit.position.x,
+          y: hit.position.y,
+          z: hit.position.z,
+        }
+        this.applyVisualTransform(hit.position, origin)
+      } else {
+        this.lastHitSurface = false
+        this.currentAimPointCm = {
+          x: fallbackPos.x,
+          y: fallbackPos.y,
+          z: fallbackPos.z,
+        }
+        this.applyVisualTransform(fallbackPos, origin)
       }
-      this.applyVisualTransform(hit.position, origin)
+      this.updateSpanReadout()
     })
-
-    if (!hitApplied) {
-      this.lastHitSurface = false
-      this.currentAimPointCm = {
-        x: fallbackPos.x,
-        y: fallbackPos.y,
-        z: fallbackPos.z,
-      }
-      this.applyVisualTransform(fallbackPos, origin)
-    }
-
-    this.updateSpanReadout()
   }
 
   private applyVisualTransform(targetPos: vec3, cameraPos: vec3): void {

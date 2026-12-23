@@ -2,10 +2,11 @@
 
 **RoofScope (Round 3)** is a ground-up spatial AR roof measurement and material/cost estimation Lens designed for **Snap Spectacles (SPECS)** and built for **Learn AR with SPECS — Round 3** (approved Dec 22, 2026; submission deadline Jan 25, 2027, 5:00 PM ET).
 
-> **Important Status Flag — Lens Studio Interactive Preview Pending**
-> This repository was scaffolded and unit-tested in a headless Linux cloud environment where **Lens Studio desktop and CLAD MCP tooling are not installed**.
-> - **Verified in this environment:** Pure TypeScript 3D roof geometry math, pitch multiplier logic, material takeoff calculations, cost estimator, and session state machine (`tests/roofscope-r3.test.mjs`).
-> - **NOT YET VERIFIED (Required before submission):** Opening `roofscope.esproj` in Lens Studio 5.25.1, running CLAD to wire the SceneObjects/UIKit components in `Assets/Scene.scene`, running Interactive Preview walkthroughs, and executing the LEAF scenarios in Lens Studio. See [`devpost/lens-studio-verification-steps.md`](devpost/lens-studio-verification-steps.md) for the exact step-by-step runbook.
+> **Verification Status — Lens Studio 5.25.1 Interactive Preview & LEAF Verified (`round-3-rebuild`)**
+> - **Pure Core Engine Tests:** `node --test tests/roofscope-r3.test.mjs` — **6/6 PASS**.
+> - **Lens Studio 5.25.1.26112106 + CLAD Scene Wiring:** All 7 Round 3 SceneObjects (`RoofScopeApp`, `PreviewRoofStandIn`, `RoofSurfaceReticle`, `RoofPolygonVisualizer`, `MeasureControlDock`, `EstimateSummaryPanel`, `RoofScopeR3LeafIndex`), 10 UIKit 4.0 buttons, box collider, and additive-safe unlit materials wired into `Assets/Scene.scene`; **0 TypeScript compile errors** and **0 runtime errors** in SPECS 27 Interactive Preview.
+> - **LEAF Preview Scenarios (`RoofScopeR3LeafIndex`):** **3/3 PASS** (`roofscope-r3-measure-close-facet`, `roofscope-r3-estimate-material-waste`, `roofscope-r3-multifacet-reset`).
+> - **Interactive Preview Walkthrough:** All 5 Done Criteria in `devpost/design-brief.md` verified interactively in SPECS 27 Preview (`logic proven`; real SPECS hardware sunlight/comfort remains `feel unproven`). See [`devpost/lens-studio-verification-steps.md`](devpost/lens-studio-verification-steps.md) for the runbook.
 
 ---
 

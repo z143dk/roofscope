@@ -1,0 +1,74 @@
+- !<AssetImportMetadata/4eb9d49c-dd96-479f-b807-40dc0e9dae5f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 956a9671-d2e2-47fe-b30b-1e9e9a52de59
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 956a9671-d2e2-47fe-b30b-1e9e9a52de59
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 15697ac3-8653-47a3-850e-4b3eb8e694d0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/15697ac3-8653-47a3-850e-4b3eb8e694d0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 1c22f3c3-d174-4947-8a17-0916394f4b4b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    closePlaneButton: false
+    dockRoot: false
+    dropPointButton: false
+    estimateButton: false
+    materialButton: false
+    materialButtonLabel: false
+    pitchButton: false
+    pitchButtonLabel: false
+    statusText: false
+    undoButton: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - dockRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dropPointButton: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      undoButton: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      closePlaneButton: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      pitchButton: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      materialButton: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      estimateButton: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      statusText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      pitchButtonLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      materialButtonLabel: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject dockRoot {"hint":"Root container SceneObject for the compact measurement dock."}'
+    - '// @input AssignableType_1 dropPointButton {"hint":"UIKit Button: drops a roof corner at the current gaze point."}'
+    - '// @input AssignableType_2 undoButton {"hint":"UIKit Button: removes the most recent draft corner."}'
+    - '// @input AssignableType_3 closePlaneButton {"hint":"UIKit Button: closes the active roof plane once >= 3 corners exist."}'
+    - '// @input AssignableType_4 pitchButton {"hint":"UIKit Button: cycles roof pitch (4/12..12/12)."}'
+    - '// @input AssignableType_5 materialButton {"hint":"UIKit Button: cycles roofing material (Arch. Shingle / 3-Tab / Metal Seam)."}'
+    - '// @input AssignableType_6 estimateButton {"hint":"UIKit Button: opens the full Estimate Summary panel once >= 1 facet is closed."}'
+    - '// @input Component.Text statusText {"hint":"Text component showing live status, facet count, and running squares."}'
+    - '// @input Component.Text pitchButtonLabel {"hint":"Optional Text label on the Pitch button."}'
+    - '// @input Component.Text materialButtonLabel {"hint":"Optional Text label on the Material button."}'
